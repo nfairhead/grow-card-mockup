@@ -1,4 +1,4 @@
-var CACHE = 'grow-card-mockup-v1';
+var CACHE = 'grow-card-mockup-v2';
 var ASSETS = ['./','index.html','share.html','card.css','card.js','manifest.webmanifest','example.vcf',
   'icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png','logo-96.png','qr.png'];
 self.addEventListener('install', function(e){
