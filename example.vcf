@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Example Store
+N:;Example Store;;;
+ORG:Example Store
+TITLE:Grow Card (EXAMPLE DATA)
+TEL;TYPE=WORK,VOICE:+61 7 5555 0100
+EMAIL;TYPE=INTERNET,WORK:hello@example.com
+URL:https://example.com
+ADR;TYPE=WORK:;;1 Example Street;Surfers Paradise;QLD;4217;Australia
+NOTE:EXAMPLE DATA. Staged mockup of a Grow Card from It's On Sale (https://itsonsale.com.au).
+END:VCARD

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>Share your Grow Card | Example Store</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#070b18">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="card.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="mock"><span>EXAMPLE DATA, STAGED MOCKUP</span></div>
+  <header class="glass hero">
+    <img class="logo" src="logo-96.png" alt="Example Store logo (placeholder)" width="96" height="96" style="width:64px;height:64px;border-radius:16px">
+    <h1 style="font-size:22px">Share your Grow Card</h1>
+    <p class="tag">Merchant view. Show this QR code or send it to a customer.</p>
+  </header>
+  <section class="glass share">
+    <div class="qrbox"><img src="qr.png" alt="QR code that opens the Example Store Grow Card" width="260" height="260"></div>
+    <div class="url" id="cardUrl"></div>
+    <button class="btn" id="shareBtn" type="button">Send card link</button>
+    <div style="height:8px"></div>
+    <button class="btn alt" id="copyBtn" type="button">Copy link</button>
+    <div style="height:8px"></div>
+    <a class="btn alt" href="./">Preview the card</a>
+  </section>
+  <section class="glass sec">
+    <h2>What your customer sees</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><span>They scan the QR code with their phone camera</span></li>
+      <li><span class="n">2</span><span>Your Grow Card opens, with your 10 ways in</span></li>
+      <li><span class="n">3</span><span>They add it to their home screen, and your logo sits there like an app</span></li>
+    </ol>
+  </section>
+  <p class="foot">on <a href="https://itsonsale.com.au">It's On Sale</a><span class="gst">EXAMPLE DATA. No real store, prices or links.</span></p>
+</div>
+<script>
+(function(){
+  var url = new URL('./?source=qr', location.href).href;
+  document.getElementById('cardUrl').textContent = url;
+  var s = document.getElementById('shareBtn');
+  s.addEventListener('click', function(){
+    if (navigator.share) navigator.share({title:'Example Store Grow Card', text:'Here is the Example Store Grow Card.', url:url}).catch(function(){});
+    else window.location.href = 'sms:?&body=' + encodeURIComponent('Here is the Example Store Grow Card: ' + url);
+  });
+  var c = document.getElementById('copyBtn');
+  c.addEventListener('click', function(){
+    (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(function(){ c.textContent='Link copied'; }, function(){ c.textContent='Press and hold the link above to copy'; });
+  });
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+})();
+</script>
+</body>
+</html>
