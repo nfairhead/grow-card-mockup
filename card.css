@@ -31,8 +31,6 @@ h1{margin:0;font-size:26px;letter-spacing:.01em}
 .ways .n{flex:0 0 34px;height:34px;border-radius:12px;background:linear-gradient(180deg,var(--orange2),var(--orange));display:grid;place-items:center;font-size:14px;font-weight:800}
 .ways .go{margin-left:auto;color:var(--peach)}
 .ways small{display:block;font-weight:500;font-size:12px;color:#c3cde6}
-.pays{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
-.pays li{padding:7px 12px;border-radius:10px;background:#081026;border:1px solid var(--line);font-size:13px;font-weight:800}
 .acts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
 .acts .btn{font-size:14px;padding:10px 6px;min-height:46px}
 .foot{text-align:center;color:#aab6d3;font-size:13px;margin-top:6px}
@@ -43,3 +41,17 @@ h1{margin:0;font-size:26px;letter-spacing:.01em}
 .qrbox img{display:block;width:260px;height:260px;image-rendering:pixelated}
 .url{word-break:break-all;font-size:12px;color:#c3cde6;margin:4px 0 12px}
 .how{counter-reset:s}
+
+/* Social and payment icons, copied from the Grow Card (grow-preview.php 52ab7d1c + ios-md-grow.css) */
+.store_pop_social{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0;padding:0;list-style:none}
+.ios-social-link{width:38px;height:38px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 4px 10px rgba(0,0,0,.3);text-decoration:none}
+.ios-social-link svg{width:16px;height:16px;fill:#fff;display:block}
+.social-facebook{background:#1877f2}
+.social-instagram{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+.social-youtube{background:#ff0000}
+.social-x,.social-tiktok{background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 4px 10px rgba(0,0,0,.3)}
+.social-linkedin{background:#0a66c2}
+.social-pinterest{background:#e60023}
+.pays{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;list-style:none;margin:0;padding:0}
+.pays li{padding:0;border:0;background:none;display:flex;align-items:center}
+.pays img{height:18px;width:auto;display:block;background:#fff;border-radius:4px;padding:2px 6px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.14)}
